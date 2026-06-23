@@ -29,8 +29,8 @@ jobs:
         with:
           node-version: 22
 
-      - name: Rewrite for GitHub Pages base path
-        run: node scripts/rewrite-urls.mjs
+      - name: Apply GitHub Pages base path
+        run: node scripts/apply-github-pages.mjs
         env:
           BASE_PATH: /${{ github.event.repository.name }}
 
