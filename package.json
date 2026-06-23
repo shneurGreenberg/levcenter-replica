@@ -1,0 +1,21 @@
+{
+  "name": "levcenter-replica",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-hosted bilingual replica of levcenter.ru",
+  "type": "module",
+  "scripts": {
+    "crawl": "node scripts/crawl-pages.mjs",
+    "assets": "node scripts/download-assets.mjs",
+    "rewrite": "node scripts/rewrite-urls.mjs",
+    "mirror": "node scripts/build.mjs",
+    "validate": "node scripts/validate-links.mjs",
+    "build": "node scripts/build.mjs",
+    "qa": "node scripts/qa-smoke.mjs",
+    "serve": "npx --yes serve public -l 3000",
+    "preview": "npm run build && npm run serve"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

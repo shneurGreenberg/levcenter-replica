@@ -1,0 +1,145 @@
+{
+  "crawledAt": "2026-06-23T10:39:37.859Z",
+  "results": [
+    {
+      "route": "/",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\index.html",
+      "bytes": 471544
+    },
+    {
+      "route": "/o-nas",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\o-nas\\index.html",
+      "bytes": 151785
+    },
+    {
+      "route": "/programmi",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\programmi\\index.html",
+      "bytes": 156798
+    },
+    {
+      "route": "/docs",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\docs\\index.html",
+      "bytes": 106193
+    },
+    {
+      "route": "/komanda",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\komanda\\index.html",
+      "bytes": 205822
+    },
+    {
+      "route": "/roditelyam",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\roditelyam\\index.html",
+      "bytes": 157473
+    },
+    {
+      "route": "/uchebny-centr",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\uchebny-centr\\index.html",
+      "bytes": 153702
+    },
+    {
+      "route": "/kak-poluchit-pomosch",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\kak-poluchit-pomosch\\index.html",
+      "bytes": 154661
+    },
+    {
+      "route": "/kak-nam-pomoch",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\kak-nam-pomoch\\index.html",
+      "bytes": 144342
+    },
+    {
+      "route": "/smi-o-nas",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\smi-o-nas\\index.html",
+      "bytes": 171912
+    },
+    {
+      "route": "/contakty",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\contakty\\index.html",
+      "bytes": 121171
+    },
+    {
+      "route": "/support",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\support\\index.html",
+      "bytes": 129332
+    },
+    {
+      "route": "/en",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\en\\index.html",
+      "bytes": 693259
+    },
+    {
+      "route": "/about-en",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\about-en\\index.html",
+      "bytes": 394950
+    },
+    {
+      "route": "/school-en",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\school-en\\index.html",
+      "bytes": 169742
+    },
+    {
+      "route": "/aid-en",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\aid-en\\index.html",
+      "bytes": 112512
+    },
+    {
+      "route": "/contacts-en",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\contacts-en\\index.html",
+      "bytes": 100977
+    },
+    {
+      "route": "/education-en",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\education-en\\index.html",
+      "bytes": 132184
+    },
+    {
+      "route": "/gallery-photo-en",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\gallery-photo-en\\index.html",
+      "bytes": 184722
+    },
+    {
+      "route": "/gallery-pool-en",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\gallery-pool-en\\index.html",
+      "bytes": 110342
+    },
+    {
+      "route": "/gallery-video-en",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\gallery-video-en\\index.html",
+      "bytes": 110765
+    },
+    {
+      "route": "/media-en",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\media-en\\index.html",
+      "bytes": 107337
+    },
+    {
+      "route": "/news-en",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\news-en\\index.html",
+      "bytes": 107016
+    },
+    {
+      "route": "/onetime-en",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\onetime-en\\index.html",
+      "bytes": 21585
+    },
+    {
+      "route": "/pertners-en",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\pertners-en\\index.html",
+      "bytes": 299806
+    },
+    {
+      "route": "/pool-en",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\pool-en\\index.html",
+      "bytes": 128442
+    },
+    {
+      "route": "/recurrent-en",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\recurrent-en\\index.html",
+      "bytes": 29372
+    },
+    {
+      "route": "/reviews-en",
+      "outPath": "C:\\Users\\770ab\\projects\\levcenter-replica\\source\\pages\\reviews-en\\index.html",
+      "bytes": 122359
+    }
+  ]
+}

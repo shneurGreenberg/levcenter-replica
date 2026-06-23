@@ -1,0 +1,6 @@
+[build]
+  publish = "public"
+  command = "npm run build"
+
+# Netlify serves /path/index.html for /path automatically.
+# public/_redirects handles explicit rewrites if needed.
