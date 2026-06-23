@@ -9,14 +9,14 @@ if (!BASE_PATH) {
   process.exit(1);
 }
 
-async function collectCssFiles(dir) {
+async function collectAssetFiles(dir, extensions) {
   const files = [];
   async function walk(current) {
     const entries = await fs.readdir(current, { withFileTypes: true });
     for (const entry of entries) {
       const full = path.join(current, entry.name);
       if (entry.isDirectory()) await walk(full);
-      else if (entry.name.endsWith('.css')) files.push(full);
+      else if (extensions.some((ext) => entry.name.endsWith(ext))) files.push(full);
     }
   }
   await walk(dir);
@@ -26,9 +26,10 @@ async function collectCssFiles(dir) {
 async function main() {
   console.log(`Applying GitHub Pages base path: ${BASE_PATH}\n`);
   const htmlFiles = await collectHtmlFiles(PUBLIC_DIR);
-  const cssFiles = await collectCssFiles(PUBLIC_DIR);
+  const cssFiles = await collectAssetFiles(PUBLIC_DIR, ['.css']);
+  const jsFiles = await collectAssetFiles(path.join(PUBLIC_DIR, 'vendor'), ['.js']);
 
-  for (const file of [...htmlFiles, ...cssFiles]) {
+  for (const file of [...htmlFiles, ...cssFiles, ...jsFiles]) {
     const original = await fs.readFile(file, 'utf8');
     const updated = applyBasePath(original, BASE_PATH);
     if (updated !== original) {

@@ -11,6 +11,7 @@
     "mirror": "node scripts/build.mjs",
     "validate": "node scripts/validate-links.mjs",
     "build": "node scripts/build.mjs",
+    "inject-mobile": "node scripts/inject-mobile-fix.mjs",
     "qa": "node scripts/qa-smoke.mjs",
     "serve": "npx --yes serve public -l 3000",
     "preview": "npm run build && npm run serve"

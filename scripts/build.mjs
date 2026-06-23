@@ -6,6 +6,7 @@ const steps = [
   ['crawl-pages.mjs', 'Crawl live pages'],
   ['download-assets.mjs', 'Download & localize assets'],
   ['rewrite-urls.mjs', 'Rewrite URLs into public/'],
+  ['inject-mobile-fix.mjs', 'Inject mobile viewport fixes'],
   ['validate-links.mjs', 'Validate links'],
 ];
 
